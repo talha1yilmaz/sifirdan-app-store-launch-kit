@@ -1,0 +1,14 @@
+# Sırlar asla girmesin
+.env
+.env.*
+*.key
+*.pem
+**/secrets*
+**/*service_role*
+
+# Sistem
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
